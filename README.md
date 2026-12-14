@@ -31,7 +31,7 @@ I build at the intersection of **IoT, computer vision, and applied AI / machine 
 
 My background in precision manufacturing QA and QC shapes how I look at engineering: pay attention to measurements, investigate what went wrong, and keep the limits of a result visible. Today, I focus on how software and vision models behave inside real hardware.
 
-- **Education:** Bachelor of Computer Engineering, Institut Teknologi Batam (ITEBA) — final thesis defense passed on 31 August 2026 (graduation ceremony pending), GPA `3.74 / 4.00`
+- **Education:** Bachelor of Computer Engineering (S.T.), Institut Teknologi Batam (ITEBA), 2026 · GPA `3.74 / 4.00`
 - **Certification:** [Red Hat Certified System Administrator (RHCSA)](https://rhtapps.redhat.com/verify?certId=240-242-487) — RHEL 9 · Credential ID `240-242-487` · Current until `12 December 2027`
 - **Location:** Batam, Riau Islands, Indonesia
 
@@ -52,18 +52,18 @@ My background in precision manufacturing QA and QC shapes how I look at engineer
 
 | Domain | Stack & Tools |
 | :--- | :--- |
-| **Embedded & IoT** | ESP32-S3 Sense, Arduino, C/C++, FreeRTOS, LittleFS, OV2640, I2S audio (MAX98357A), PWM haptics, Fusion 360, PETG 3D printing |
+| **Embedded & Automation** | ESP32-S3 Sense, Arduino, C/C++, FreeRTOS, LittleFS, PLC, OV2640, I2S audio, PWM haptics, Fusion 360, PETG 3D printing |
 | **AI & Computer Vision** | Python, PyTorch, Ultralytics YOLO11, OpenCV, transfer learning, image classification, dataset curation, confidence-based rejection |
 | **Backend & Infrastructure** | FastAPI, PHP / Laravel, REST APIs, WebSocket, MQTT, AWS EC2 (CUDA), SQLite, MySQL, RHEL 9, LVM, `systemd`, SELinux, Git |
-| **Quality Engineering** | GD&T, dimensional & optical inspection, calipers, micrometers, surface roughness testing, profile projectors, FQC/IPQC, root-cause analysis |
+| **Quality Engineering** | ISO 9001, IATF 16949, IQC/IPQC/FQC, CMM, Surface Roughness Tester, GD&T, calipers, micrometers, profile projectors, height gauges, 7 QC Tools (RCA) |
 
 ---
 
 ### Experience Snapshot
 
-- **Backend Developer Intern** — PT. Filltech Berkah Bersama, Batam *(Sep–Dec 2025)*
-- **QC Inspector** — PT. ENNOVI Precision Machining Batam *(2020–2025)*
-- **QA Technician** — PT. NOK Freudenberg Batam *(2018–2020)*
+- **Backend Developer Intern** — PT. Filltech Berkah Bersama, Batam *(Sep – Dec 2025)*
+- **QC Inspector** — PT. ENNOVI Precision Machining Batam *(Dec 2020 – Sep 2025)*
+- **QA Technician** — PT. NOK Freudenberg Batam *(Jul 2018 – Jul 2020)*
 
 ---
 
